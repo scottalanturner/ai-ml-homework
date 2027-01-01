@@ -16,7 +16,7 @@ I created my homework repository, added a folder for Homework 0 and filled in th
 
 ## Results
 
-Your screenshot will go here in Step 6.
+![My repository page](screenshot.png)
 
 ## Reflection
 
